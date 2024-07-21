@@ -16,5 +16,5 @@ Solución tarea:
 # Entregas - Dejo la parte que realicé cuando se trabajó en grupo
 
 * [Entendimiento de los datos](Entendimiento-de-datos)
-* [Modelo multidimensional y diseño ETL](Modelo-multidimensional)
+* [Modelo multidimensional y diseño ETL](Modelo-multidimensional-grupo)
 * [Implementar el proceso ETL](Implementar-proceso-ETL)
