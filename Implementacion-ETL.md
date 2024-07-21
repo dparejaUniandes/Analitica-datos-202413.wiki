@@ -18,4 +18,4 @@ Es indispensable conocer las fuentes de datos para que la información quede bie
 * Acá se consolida la información de las dimensiones con respecto a la información que está almacenada en el modelo relacional provisto por WWImporters, es indispensable la tabla movimientos_v2 para poder realizar los joins y obtener la información de cada registro, además, se obtiene la Cantidad de productos movidos. La información es almacenada en la tabla Hecho_Movimiento en la bodega de datos.
 
 Notebook con la implementación del proceso ETL:
-* https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Estudiante_81_202413/blob/main/Semana%204/MISW-Soluci%C3%B3n-ETLS4.ipynb
+* https://github.com/dparejaUniandes/Analitica-datos-202413/blob/main/Semana%204/MISW-Soluci%C3%B3n-ETLS4.ipynb
