@@ -21,5 +21,5 @@ Visualizar los resultados del proyecto de datos y facilitar la interacción de l
 
 
 ### Entregable 3: Posible uso del tablero.
-* [Tablero de control considerando un rol específico](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Estudiante_81_202413/blob/main/Semana%206/Punto%203%20Uso%20Tablero%20de%20control.pdf)
+* [Tablero de control considerando un rol específico](https://github.com/dparejaUniandes/Analitica-datos-202413/blob/main/Semana%206/Punto%203%20Uso%20Tablero%20de%20control.pdf)
 * Si el documento anterior no se visualiza correctamente, se puede ingresar al siguiente enlace, pero es necesario estar registrado con el correo de la universidad [Uso del tablero de control](https://uniandes-my.sharepoint.com/:b:/g/personal/d_pareja_uniandes_edu_co/EWU_Vf0PxZZHpj-LxSxwKL0BDGh3vKMLFhgh6SkShZg5pw?e=DSxqSe)
