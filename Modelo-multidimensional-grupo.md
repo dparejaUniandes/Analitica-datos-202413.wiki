@@ -24,12 +24,6 @@ A continuación, se presentan el modelo.
 
 ## Diseño del proceso ETL
 
-
-### Dimensión Aeropuerto
-![image](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G26_202413/assets/69640416/80681649-93d2-42d3-8574-1b547cf89c82)
-
-La imagen anterior representa un flujo de trabajo de ETL para manejar datos relacionados con aeropuertos. Comienza con la extracción de campos específicos como código iata, nombre, sigla, categoría, entre otros, desde la Tabla aeropuertosCopia. Luego, el proceso incluye varias transformaciones, como la creación de identificadores únicos, eliminación de duplicados, y validaciones de formatos de datos y valores numéricos. Finalmente, los datos transformados se cargan en la "Tabla Aeropuerto" destinada a almacenar los datos limpios y estructurados, listos para su uso en los diferentes análisis de la organización o reportes operacionales. Este flujo asegura la integridad y la precisión de los datos de los aeropuertos en la base de datos destino.
-
 ### Dimensión Divipola
 **Descripción**: 
 * No se incluye el campo NombreAreaMetropolitana porque tiene casi todos los valores en null, tiene 14958 registros en null de 15758 
@@ -67,26 +61,3 @@ La imagen anterior representa un flujo de trabajo de ETL para manejar datos rela
 
 </p>
 
-### Dimensión Fecha
-* **Descripción**: 
-La dimensión Fecha integra datos temporales de múltiples fuentes, incluyendo aeropuertosCopia, vuelosCopia, pibCopia y proyeccionesCopia, para crear una dimensión de tiempo completa y consistente. El proceso extrae campos de fecha relevantes de estas fuentes y genera un rango continuo de fechas desde el 1 de enero de 2005 hasta el 31 de diciembre de 2017, cubriendo todas las necesidades temporales del proyecto. Las transformaciones incluyen la generación de fechas, el cálculo de campos adicionales como año, mes y día, y la creación de una clave surrogate única (ID_Fecha) para cada registro. Los datos transformados se cargan en la tabla de dimensión Fecha, que incluye campos como ID_Fecha, Dia, Mes y Anio. Este enfoque integral asegura una granularidad diaria, facilita la integridad referencial, optimiza el rendimiento de las consultas y proporciona flexibilidad para futuros análisis temporales en todo el data warehouse.
-
-![image](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G26_202413/assets/6401129/46ab12c0-4b36-42c4-b089-27e5bad7186b)
-
-### Dimensión Ubicacion
-* **Descripción**: 
-El proceso ETL para la dimensión Ubicacion consiste en extraer los datos de latitud y longitud de las tablas aeropuertosCopia y divipolaCopia, limpiarlos para asegurar que estén dentro de los rangos válidos, unificar las ubicaciones eliminando duplicados para mantener una única entrada por ubicación, asignar un identificador único (ID_Ubicacion_DWH) a cada registro de ubicación, y cargar los datos transformados en la tabla de dimensión Ubicacion.
-
-![image](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G26_202413/assets/43754402/9aebd9eb-e2b0-42eb-8d0a-6ed301b3f471)
-
-### Tabla Hecho_Vuelo
-* **Descripción**: 
-El proceso ETL para la tabla Hecho_Vuelos consiste en extraer datos de las tablas transaccionales vuelosCopia2, aeropuertosCopia, divipolaCopia, y PIBCopia, transformarlos mediante la combinación de datos para obtener las claves foráneas correspondientes (ID_Fecha, ID_Aeropuerto_Origen_DWH, ID_Aeropuerto_Destino_DWH, ID_Centro_Poblado_DWH, ID_Municipio_DWH, ID_Departamento_DWH, ID_Pib_DWH), y finalmente cargar los datos transformados en la tabla de hechos Hecho_Vuelos con campos seleccionados como Sillas_Disponibles, Numero_Pasajeros, y Carga_Bordo
-
-![image](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G26_202413/assets/43754402/cb014c85-ffe5-484f-a83d-ec0c7fdc2b6f)
-
-### Tabla Proyecciones
-* **Descripción**: 
-Proyecciones se basa en la tabla ProyeccionesCopia como fuente principal de datos. El proceso inicia extrayendo información clave: Anio, DPNOM, Total Hombres y Total Mujeres. Las transformaciones incluyen mapear DPNOM a ID_Departamento_DWH utilizando la dimensión Departamento, convertir Anio a ID_Fecha usando la dimensión Fecha, validar y corregir valores atípicos en los totales de hombres y mujeres, y calcular el total de población. Finalmente, los datos transformados se cargan en la tabla de hechos Proyecciones, incluyendo campos como ID_Departamento_DWH, ID_Fecha, Total_Hombres, Total_Mujeres y Total_Poblacion. Este diseño asegura una integración eficiente de las proyecciones demográficas con las dimensiones de tiempo y departamento, permitiendo análisis detallados de tendencias poblacionales a lo largo del tiempo y por región.
-
-![image](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G26_202413/assets/6401129/069e46cb-9b45-4cb1-9958-6b575d564a4c)
