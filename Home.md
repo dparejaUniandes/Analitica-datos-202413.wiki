@@ -17,4 +17,4 @@ Solución tarea:
 
 * [Entendimiento de los datos](Entendimiento-de-datos)
 * [Modelo multidimensional y diseño ETL](Modelo-multidimensional-grupo)
-* [Implementar el proceso ETL](https://github.com/dparejaUniandes/Analitica-datos-202413/blob/main/Implementacion%20del%20proceso%20de%20ETL/MISW-Soluci%C3%B3n-ETL-GeografiaConDemografia.ipynb)
+* [Implementar el proceso ETL](Proceso-ETL-g)
