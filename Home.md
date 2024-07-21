@@ -12,3 +12,9 @@ Solución tarea:
 
 # Semana 6
 * [Tarea: Crear un tablero de control](Crear-tablero-de-control)
+
+# Entregas - Dejo la parte que realicé cuando se trabajó en grupo
+
+* [Entendimiento de los datos](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G26_202413/wiki/Entendimiento-de-los-datos)
+* [Modelo multidimensional y diseño ETL](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G26_202413/wiki/Modelo-multidimensional-y-dise%C3%B1o-ETL)
+* [Implementar el proceso ETL](https://github.com/MISW-4402-Analisis-y-Modelado-de-datos/Proyecto_G26_202413/wiki/Implementar-el-proceso-ETL)
